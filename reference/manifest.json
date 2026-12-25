@@ -79,5 +79,52 @@
   ],
   "gif_count": 8,
   "captions": "English automatic, cue starts, not verified word-level",
-  "scope": "private reference and non-weapon hobby visual engineering study; exact physical dimensions unknown"
+  "scope": "private reference and non-weapon hobby visual engineering study; exact physical dimensions unknown",
+  "detail_frames": [
+    {
+      "timestamp_s": 2.4,
+      "path": "frames/detail-02.40s.png",
+      "sha256": "79f470ba2a2bbf100f85f6adf57e5a06fa18c43008999140ead444c41e7f7eee"
+    },
+    {
+      "timestamp_s": 3.75,
+      "path": "frames/detail-03.75s.png",
+      "sha256": "4724b2481c9e012c147e99b8af56d3ae116fcf591ec23438622d23c6d05094e2"
+    },
+    {
+      "timestamp_s": 9.0,
+      "path": "frames/detail-09.00s.png",
+      "sha256": "591debd8038c5381f57ac00bcf8ffd6c0d64b23eb34f94d507987306007fe511"
+    },
+    {
+      "timestamp_s": 19.1,
+      "path": "frames/detail-19.10s.png",
+      "sha256": "fbf1575040f45fcfe16b741868ed74e050423b62bcc072ec808e870092e9b718"
+    },
+    {
+      "timestamp_s": 19.5,
+      "path": "frames/detail-19.50s.png",
+      "sha256": "a490004b018bf3ac24cf06819556d08ae82b3eac8d04def246e3656c8ca054b5"
+    },
+    {
+      "timestamp_s": 29.0,
+      "path": "frames/detail-29.00s.png",
+      "sha256": "df7a4a32fb84905088f4dcf8764ac246a12a7b7966c9299281d1786a1c7fd5c2"
+    },
+    {
+      "timestamp_s": 29.75,
+      "path": "frames/detail-29.75s.png",
+      "sha256": "1aad0dcaf527ced26e7e3e597694e8c097f9c14491e811529fac019448817818"
+    },
+    {
+      "timestamp_s": 35.75,
+      "path": "frames/frame-15-035.75s.png",
+      "sha256": "e63d83ef0c6326e9f6a6491e76a1ba692b82682f9296bc46241e33fa6bf98a2a"
+    },
+    {
+      "timestamp_s": 36.3,
+      "path": "frames/detail-36.30s.png",
+      "sha256": "0cae4cad26284d16b36b0a34a5c39c73e088cc7ecc96dcc047cdb146e79a3b80"
+    }
+  ]
 }

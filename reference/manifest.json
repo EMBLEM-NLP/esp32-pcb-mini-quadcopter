@@ -1,0 +1,83 @@
+{
+  "source": "https://www.youtube.com/shorts/a4DlWbg9LwI",
+  "title": "How I built a $50 drone at home",
+  "creator": "Peek Inside",
+  "media": "1080x1920 silent video-only source; no audio copied",
+  "local_source_filename": "YouTube-a4DlWbg9LwI.mp4",
+  "source_sha256": "e00d250ff3ddb8aaf3ca755345398578687d25750af99f40a16412c51184d82b",
+  "frames": [
+    {
+      "timestamp_s": 0.5,
+      "path": "frames/frame-01-000.5s.jpg",
+      "sha256": "32a2f565347837e97eaed69f6bff21105d29301fd7956d6e8c2acb2a9cdd829c"
+    },
+    {
+      "timestamp_s": 4.6,
+      "path": "frames/frame-02-004.6s.jpg",
+      "sha256": "ce204a4b7254e07f789cc69199bf1ffc628b12a1f6ab95fc6c034205f27a477c"
+    },
+    {
+      "timestamp_s": 7.2,
+      "path": "frames/frame-03-007.2s.jpg",
+      "sha256": "78eb8fd4acc54dfaa74fce3806a7897a686a689ffa51755c2761e16846b69e4f"
+    },
+    {
+      "timestamp_s": 11.7,
+      "path": "frames/frame-04-011.7s.jpg",
+      "sha256": "4f7b15124203ca492bb3e59cb1dfba5e12a0cf6c9d5969bad2ff44d939721789"
+    },
+    {
+      "timestamp_s": 15.6,
+      "path": "frames/frame-05-015.6s.jpg",
+      "sha256": "4419702b609d987c1b15d0132ec47eb47cba724255860c2c2950ba331dc845cb"
+    },
+    {
+      "timestamp_s": 19,
+      "path": "frames/frame-06-019.0s.jpg",
+      "sha256": "6a826615b4f0debea52e140d2f561cf0a19717cc60bd41fe84a0c8d38a2740df"
+    },
+    {
+      "timestamp_s": 24.5,
+      "path": "frames/frame-07-024.5s.jpg",
+      "sha256": "06b8da65d8f2f999608d63a4d92a99bbd3a8c46d14029a26f6434123c0f7e710"
+    },
+    {
+      "timestamp_s": 29.8,
+      "path": "frames/frame-08-029.8s.jpg",
+      "sha256": "bd580e374c2c663bb0419eb18c1e90f6afd2213ba6ab94f8abcc2d401b4dcfab"
+    },
+    {
+      "timestamp_s": 32.8,
+      "path": "frames/frame-09-032.8s.jpg",
+      "sha256": "ffa8ba8a7662b7fde98203dab9066e5c670b10cbee09aab5adb8e3e398d0b986"
+    },
+    {
+      "timestamp_s": 35.8,
+      "path": "frames/frame-10-035.8s.jpg",
+      "sha256": "c2c1f747a368eeda760f2fb1adabd740c9b4a3e2c04f8eee35cfe44c33dccf40"
+    },
+    {
+      "timestamp_s": 36.8,
+      "path": "frames/frame-11-036.8s.jpg",
+      "sha256": "4bf9c1a91eb1703cb9960292ff6af135a8c5db285733f1ba8424270259128dce"
+    },
+    {
+      "timestamp_s": 37.9,
+      "path": "frames/frame-12-037.9s.jpg",
+      "sha256": "ae71a8faf9b2f7ebdc5a850dc282ccd786c7c9b2d3ba7e624ef1eb59dbfadf2e"
+    },
+    {
+      "timestamp_s": 40,
+      "path": "frames/frame-13-040.0s.jpg",
+      "sha256": "22d2bdfd9fd56045424e0bdb04a9c77efc1159b2ea221d623dda3c427321ff3f"
+    },
+    {
+      "timestamp_s": 44.2,
+      "path": "frames/frame-14-044.2s.jpg",
+      "sha256": "b553d46e109cb66a54d38ec9dd3a7328b412b075b65b5766f102e66e6038b74f"
+    }
+  ],
+  "gif_count": 8,
+  "captions": "English automatic, cue starts, not verified word-level",
+  "scope": "private reference and non-weapon hobby visual engineering study; exact physical dimensions unknown"
+}

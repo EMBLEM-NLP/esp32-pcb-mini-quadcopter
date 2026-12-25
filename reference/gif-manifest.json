@@ -1,0 +1,149 @@
+{
+  "source": "https://www.youtube.com/shorts/a4DlWbg9LwI",
+  "clips": [
+    {
+      "file": "gifs/01-opening.gif",
+      "start_s": 0,
+      "requested_duration_s": 4,
+      "programs": [],
+      "streams": [
+        {
+          "codec_name": "gif",
+          "width": 360,
+          "height": 640,
+          "nb_read_frames": "40"
+        }
+      ],
+      "format": {
+        "duration": "4.000000",
+        "size": "3660129"
+      }
+    },
+    {
+      "file": "gifs/02-control.gif",
+      "start_s": 4,
+      "requested_duration_s": 6,
+      "programs": [],
+      "streams": [
+        {
+          "codec_name": "gif",
+          "width": 360,
+          "height": 640,
+          "nb_read_frames": "60"
+        }
+      ],
+      "format": {
+        "duration": "6.000000",
+        "size": "6729271"
+      }
+    },
+    {
+      "file": "gifs/03-orientation.gif",
+      "start_s": 10,
+      "requested_duration_s": 5,
+      "programs": [],
+      "streams": [
+        {
+          "codec_name": "gif",
+          "width": 360,
+          "height": 640,
+          "nb_read_frames": "50"
+        }
+      ],
+      "format": {
+        "duration": "5.000000",
+        "size": "6261691"
+      }
+    },
+    {
+      "file": "gifs/04-propulsion.gif",
+      "start_s": 15,
+      "requested_duration_s": 7,
+      "programs": [],
+      "streams": [
+        {
+          "codec_name": "gif",
+          "width": 360,
+          "height": 640,
+          "nb_read_frames": "70"
+        }
+      ],
+      "format": {
+        "duration": "7.000000",
+        "size": "7795479"
+      }
+    },
+    {
+      "file": "gifs/05-speed-control.gif",
+      "start_s": 22,
+      "requested_duration_s": 6,
+      "programs": [],
+      "streams": [
+        {
+          "codec_name": "gif",
+          "width": 360,
+          "height": 640,
+          "nb_read_frames": "60"
+        }
+      ],
+      "format": {
+        "duration": "6.000000",
+        "size": "7477982"
+      }
+    },
+    {
+      "file": "gifs/06-power.gif",
+      "start_s": 28,
+      "requested_duration_s": 7,
+      "programs": [],
+      "streams": [
+        {
+          "codec_name": "gif",
+          "width": 360,
+          "height": 640,
+          "nb_read_frames": "70"
+        }
+      ],
+      "format": {
+        "duration": "7.000000",
+        "size": "7975950"
+      }
+    },
+    {
+      "file": "gifs/07-pcb-frame.gif",
+      "start_s": 35,
+      "requested_duration_s": 4,
+      "programs": [],
+      "streams": [
+        {
+          "codec_name": "gif",
+          "width": 360,
+          "height": 640,
+          "nb_read_frames": "40"
+        }
+      ],
+      "format": {
+        "duration": "4.000000",
+        "size": "4383354"
+      }
+    },
+    {
+      "file": "gifs/08-conclusion.gif",
+      "start_s": 39,
+      "requested_duration_s": 6.333,
+      "programs": [],
+      "streams": [
+        {
+          "codec_name": "gif",
+          "width": 360,
+          "height": 640,
+          "nb_read_frames": "63"
+        }
+      ],
+      "format": {
+        "duration": "6.300000",
+        "size": "5663423"
+      }
+    }
+  ]
+}

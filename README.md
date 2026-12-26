@@ -14,3 +14,7 @@ Reference acquisition and visual reconstruction. The creator's under-$50 claim, 
 ## Rights
 
 EMBLEM-NLP owned new analysis and engineering work: all rights reserved. Reference excerpts remain attributed to their creator; no claim of ownership or redistribution rights is made. No music is retained.
+
+## Review candidate
+
+[Visual profile and native KiCad graphic](geometry/README.md) · [Engineering and tooling register](engineering/README.md).

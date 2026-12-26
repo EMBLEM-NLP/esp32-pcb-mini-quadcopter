@@ -19,4 +19,4 @@ The source at 35.75 s has the clearest unobstructed blue board boundary. This st
 
 **Not a fabrication file:** no Edge.Cuts geometry, copper, pads, vias, real footprints, netlist, validated board thickness or physical motor dimensions. No ERC/DRC or flight approval is claimed; a graphics export is not electrical validation. The apparent eye holes and side strips are evidence, not mechanical interfaces.
 
-Rebuild with Python + NumPy and Pillow using the [source script](../scripts/reconstruct_visual_profile.py). Original LED project sources are unchanged. See [engineering evidence and reusable tooling](../engineering/README.md).
+Rebuild with Python + NumPy and Pillow using the [source script](../scripts/reconstruct_visual_profile.py). The original LED tooling is unchanged. See [engineering evidence and reusable tooling](../engineering/README.md).

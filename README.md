@@ -13,4 +13,4 @@ Reference acquisition and visual reconstruction. The creator's under-$50 claim, 
 
 ## Rights
 
-EMBLEM-NLP owned new analysis and engineering work: all rights reserved. Reference excerpts remain attributed to their creator and are retained privately for internal analysis; no claim of ownership or redistribution rights is made. No music is retained.
+EMBLEM-NLP owned new analysis and engineering work: all rights reserved. Reference excerpts remain attributed to their creator; no claim of ownership or redistribution rights is made. No music is retained.

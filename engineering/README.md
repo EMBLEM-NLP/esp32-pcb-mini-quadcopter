@@ -12,16 +12,16 @@
 | 35.75 s | Complete bare top outline with four rounded eye regions | Best outline tracing view |
 | 36.30 s | Yellow outline highlight | Visual confirmation only; glow masks exact edge |
 
-Captions name ESP32, MPU6050, four 720 motors, 55 mm propellers, four MOSFETs, single-cell LiPo, 3.3 V regulator, TP4056 charger, and ESP-Drone firmware. These are creator claims, not a verified BOM, part numbers, actual scale, electrical schematic or flight evidence. Parts list and narration are retained in the private reference package. Exact physical reproduction requires source CAD or real measured hardware and component documentation. No functional flight controller, wiring, firmware modifications, fabrication, assembly or flight testing has been performed.
+Captions name ESP32, MPU6050, four 720 motors, 55 mm propellers, four MOSFETs, single-cell LiPo, 3.3 V regulator, TP4056 charger, and ESP-Drone firmware. These are creator claims, not a verified BOM, part numbers, actual scale, electrical schematic or flight evidence. Source claims are recorded in the reference captions. Exact physical reproduction requires source CAD or real measured hardware and component documentation. No functional flight controller, wiring, firmware modifications, fabrication, assembly or flight testing has been performed.
 
-## Tooling adapted from the LED lattice
+## LED tooling
 
-| Verified source | Reused method, not shared product design |
+| Tooling area | Reused method, not shared product design |
 |---|---|
-| [LED Lattice Digital Twin reproduction procedure](https://github.com/EMBLEM-NLP/led-lattice-digital-twin/blob/3884f5665d6199b96f9749a265133fd09c687745/REPRODUCE.md) | Immutable source frames and hashes; observed vs hypothesized geometry |
-| [Electronics Toolkit: draft PR #1 — Add verified local KiCad safe review pilot](https://github.com/EMBLEM-NLP/electronics-toolkit/pull/1) | Native CLI version, isolated review exports, source integrity; the remote bridge remains registered-fixture only |
-| [Electronics Toolkit: draft PR #2 — Add verified compact 6 × 8 mm three-LED end-to-end review](https://github.com/EMBLEM-NLP/electronics-toolkit/pull/2) | Source-pinned native geometry and visual artifact verification patterns; no LED circuit reused |
-| [Volumetric LED Matrix: draft PR #2 — Add checked KiCad node, eight-node lattice pilot and shared SDK](https://github.com/EMBLEM-NLP/volumetric-led-matrix/pull/2) | Shared SDK/CLI/MCP manifest and evidence parity architecture; LED topology functions are not aircraft design functions |
+| LED tooling — source provenance | Immutable source frames and hashes; observed vs hypothesized geometry |
+| LED tooling — native review | Native CLI version, isolated review exports, source integrity; the remote bridge remains registered-fixture only |
+| LED tooling — visual artifact verification | Source-pinned native geometry and visual artifact verification patterns; no LED circuit reused |
+| LED tooling — shared interfaces | Shared SDK/CLI/MCP manifest and evidence parity architecture; LED topology functions are not aircraft design functions |
 
 The local official KiCad CLI v10.0.9 exported the current graphical sketch successfully (seven gr_poly elements on Dwgs.User). The remote Mac engineering bridge returned HTTP 429; no arbitrary new board was registered, and no source fixture was changed.
 
